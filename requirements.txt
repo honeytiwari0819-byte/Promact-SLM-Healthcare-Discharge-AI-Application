@@ -1,0 +1,9 @@
+# Core LLM Runtime & Schema Validation
+ollama>=0.3.0,<1.0.0
+pydantic>=2.7.0,<3.0.0
+
+# Readability & Verification Checks
+textstat>=0.7.4,<1.0.0
+
+# Local Web UI (Streamlit)
+streamlit>=1.38.0,<2.0.0

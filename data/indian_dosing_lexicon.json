@@ -1,0 +1,78 @@
+{
+  "dosing_shorthand": {
+    "OD": {
+      "default": "Once daily",
+      "contextual_alternatives": ["Once daily", "Right eye (Oculus Dexter)"],
+      "hindi": "दिन में एक बार"
+    },
+    "BD": {
+      "default": "Twice daily",
+      "contextual_alternatives": ["Twice daily (Bis in die)"],
+      "hindi": "दिन में दो बार"
+    },
+    "BID": {
+      "default": "Twice daily",
+      "contextual_alternatives": ["Twice daily"],
+      "hindi": "दिन में दो बार"
+    },
+    "TDS": {
+      "default": "Three times daily",
+      "contextual_alternatives": ["Three times daily (Ter die sumendum)"],
+      "hindi": "दिन में तीन बार"
+    },
+    "TID": {
+      "default": "Three times daily",
+      "contextual_alternatives": ["Three times daily"],
+      "hindi": "दिन में तीन बार"
+    },
+    "QID": {
+      "default": "Four times daily",
+      "contextual_alternatives": ["Four times daily (Quater in die)"],
+      "hindi": "दिन में चार बार"
+    },
+    "HS": {
+      "default": "At bedtime",
+      "contextual_alternatives": ["At bedtime (Hora somni)", "Half strength"],
+      "hindi": "रात को सोते समय"
+    },
+    "SOS": {
+      "default": "Only if needed (for acute symptoms)",
+      "contextual_alternatives": ["Only if needed (Si opus sit)"],
+      "hindi": "केवल ज़रूरत पड़ने पर"
+    },
+    "PRN": {
+      "default": "As needed",
+      "contextual_alternatives": ["As needed (Pro re nata)"],
+      "hindi": "आवश्यकता अनुसार"
+    },
+    "STAT": {
+      "default": "Immediately (single urgent dose)",
+      "contextual_alternatives": ["Immediately (Statim)"],
+      "hindi": "तुरंत (एक बार)"
+    },
+    "AC": {
+      "default": "Before meals",
+      "contextual_alternatives": ["Before meals (Ante cibum)", "Anticoagulant"],
+      "hindi": "खाने से पहले"
+    },
+    "PC": {
+      "default": "After meals",
+      "contextual_alternatives": ["After meals (Post cibum)", "Platelet count"],
+      "hindi": "खाने के बाद"
+    }
+  },
+  "ambiguous_clinical_terms": {
+    "HTN": ["Hypertension (high blood pressure)"],
+    "T2DM": ["Type 2 Diabetes Mellitus (high blood sugar)"],
+    "CAD": ["Coronary Artery Disease"],
+    "SOB": ["Shortness of breath"],
+    "NBM": ["Nothing by mouth (fasting)"],
+    "Tab": ["Tablet"],
+    "Cap": ["Capsule"],
+    "Syp": ["Syrup"],
+    "Inj": ["Injection"],
+    "Gtt": ["Drops"],
+    "PR": ["Pulse rate", "Per rectum"],
+    "PT": ["Prothrombin time", "Physiotherapy", "Patient"]
+  }
+}

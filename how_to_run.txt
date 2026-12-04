@@ -1,0 +1,18 @@
+# Quick Start: Offline Healthcare SLM
+
+1. Install Python dependencies (one-time):
+   pip install -r requirements.txt
+
+2. Pull the local Ollama model (one-time):
+   ollama pull llama3.2:3b
+
+3. Generate the 100-item synthetic test set:
+   python -m scripts.generate_dataset
+
+4. Run the benchmark evaluation:
+   python -m scripts.run_benchmark
+
+5. Launch the offline Streamlit web app:
+   streamlit run app.py
+
+Note: Runs 100% locally via Ollama after setup. Use synthetic/de-identified notes only.

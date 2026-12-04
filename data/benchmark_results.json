@@ -1,0 +1,164 @@
+{
+  "model": "llama3.2:3b",
+  "num_items": 10,
+  "total_benchmark_sec": 457.11,
+  "avg_latency_sec": 45.71,
+  "estimated_100_items_sec": 4571.0,
+  "avg_flesch_kincaid_grade": 4.96,
+  "avg_factual_grounding_score": 0.9,
+  "avg_confidence_score": 0.809,
+  "clinician_review_rate": 0.5,
+  "missing_number_rate": 0.3,
+  "missing_frequency_rate": 0.2,
+  "hindi_devanagari_rate": 1.0,
+  "published_reference_baselines": {
+    "note": "Published literature reference baselines on MeDAL abbreviation disambiguation (not live API runs)",
+    "medal_electra_finetuned_acc": 0.8419,
+    "medal_500_gpt4_zeroshot_acc": 0.832,
+    "medal_500_gpt4_fewshot_acc": 0.882,
+    "medal_500_llama3_7b_zeroshot_acc": 0.58,
+    "medal_500_llama2_7b_zeroshot_acc": 0.464,
+    "citations": [
+      "Wen et al. (ClinicalNLP 2020) - MeDAL dataset & ELECTRA fine-tuned baseline",
+      "Nezhad et al. (2025) - Zero-shot/few-shot GPT-4 and LLaMA evaluations on 500 MeDAL samples"
+    ]
+  },
+  "records": [
+    {
+      "id": "CLIN-001",
+      "category": "dosing_standard",
+      "latency_sec": 61.48,
+      "flesch_kincaid_grade": 2.28,
+      "factual_grounding_score": 0.8,
+      "confidence_score": 0.65,
+      "needs_clinician_review": true,
+      "warnings": [
+        "Numbers/doses not found in output: 3"
+      ],
+      "review_reasons": [
+        "Ambiguous abbreviation(s) detected: PC",
+        "Missing dose/number token(s): 3"
+      ]
+    },
+    {
+      "id": "CLIN-002",
+      "category": "dosing_standard",
+      "latency_sec": 39.43,
+      "flesch_kincaid_grade": 7.52,
+      "factual_grounding_score": 1.0,
+      "confidence_score": 1.0,
+      "needs_clinician_review": false,
+      "warnings": [],
+      "review_reasons": []
+    },
+    {
+      "id": "CLIN-003",
+      "category": "dosing_standard",
+      "latency_sec": 36.13,
+      "flesch_kincaid_grade": 11.96,
+      "factual_grounding_score": 1.0,
+      "confidence_score": 1.0,
+      "needs_clinician_review": false,
+      "warnings": [
+        "Simple English grade level (11.96) may be too complex for patients."
+      ],
+      "review_reasons": []
+    },
+    {
+      "id": "CLIN-004",
+      "category": "dosing_standard",
+      "latency_sec": 55.98,
+      "flesch_kincaid_grade": 3.46,
+      "factual_grounding_score": 1.0,
+      "confidence_score": 0.65,
+      "needs_clinician_review": true,
+      "warnings": [],
+      "review_reasons": [
+        "Ambiguous abbreviation(s) detected: OD, HS, AC, PC"
+      ]
+    },
+    {
+      "id": "CLIN-005",
+      "category": "dosing_standard",
+      "latency_sec": 32.75,
+      "flesch_kincaid_grade": 3.24,
+      "factual_grounding_score": 1.0,
+      "confidence_score": 1.0,
+      "needs_clinician_review": false,
+      "warnings": [],
+      "review_reasons": []
+    },
+    {
+      "id": "CLIN-006",
+      "category": "dosing_standard",
+      "latency_sec": 40.4,
+      "flesch_kincaid_grade": 5.46,
+      "factual_grounding_score": 0.8,
+      "confidence_score": 0.82,
+      "needs_clinician_review": true,
+      "warnings": [
+        "Frequency/timing cues may be missing for: SOS"
+      ],
+      "review_reasons": [
+        "Missing frequency/timing cue(s): SOS"
+      ]
+    },
+    {
+      "id": "CLIN-007",
+      "category": "dosing_standard",
+      "latency_sec": 47.42,
+      "flesch_kincaid_grade": 3.71,
+      "factual_grounding_score": 0.8,
+      "confidence_score": 0.8,
+      "needs_clinician_review": true,
+      "warnings": [
+        "Numbers/doses not found in output: 5"
+      ],
+      "review_reasons": [
+        "Missing dose/number token(s): 5"
+      ]
+    },
+    {
+      "id": "CLIN-008",
+      "category": "dosing_standard",
+      "latency_sec": 66.81,
+      "flesch_kincaid_grade": 4.18,
+      "factual_grounding_score": 0.6,
+      "confidence_score": 0.32,
+      "needs_clinician_review": true,
+      "warnings": [
+        "Numbers/doses not found in output: 5",
+        "Frequency/timing cues may be missing for: PRN"
+      ],
+      "review_reasons": [
+        "Ambiguous abbreviation(s) detected: HS, PC",
+        "Missing dose/number token(s): 5",
+        "Missing frequency/timing cue(s): PRN"
+      ]
+    },
+    {
+      "id": "CLIN-009",
+      "category": "ambiguous_context",
+      "latency_sec": 45.68,
+      "flesch_kincaid_grade": 3.02,
+      "factual_grounding_score": 1.0,
+      "confidence_score": 0.85,
+      "needs_clinician_review": false,
+      "warnings": [],
+      "review_reasons": [
+        "Ambiguous abbreviation(s) detected: OD"
+      ]
+    },
+    {
+      "id": "CLIN-010",
+      "category": "ambiguous_context",
+      "latency_sec": 31.01,
+      "flesch_kincaid_grade": 4.82,
+      "factual_grounding_score": 1.0,
+      "confidence_score": 1.0,
+      "needs_clinician_review": false,
+      "warnings": [],
+      "review_reasons": []
+    }
+  ]
+}
